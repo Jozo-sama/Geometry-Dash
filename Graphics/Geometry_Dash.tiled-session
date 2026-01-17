@@ -1,0 +1,45 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "carte.tmx",
+    "expandedProjectPaths": [
+        "."
+    ],
+    "fileStates": {
+        "GD.tsx": {
+            "scaleInDock": 5.5,
+            "scaleInEditor": 1.5
+        },
+        "carte.tmx": {
+            "scale": 0.25,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 5312,
+                "y": -942
+            }
+        }
+    },
+    "last.imagePath": "C:/Users/USER/Desktop/Geometry dash/images",
+    "map.height": 520,
+    "map.lastUsedFormat": "tmx",
+    "map.tileHeight": 1,
+    "map.tileWidth": 1,
+    "map.width": 41600,
+    "openFiles": [
+        "GD.tsx",
+        "carte.tmx"
+    ],
+    "project": "Geometry_Dash.tiled-project",
+    "recentFiles": [
+        "GD.tsx",
+        "carte.tmx"
+    ],
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.tileSize": {
+        "height": 1,
+        "width": 1
+    },
+    "tileset.useTransparentColor": true
+}
